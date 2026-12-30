@@ -10,3 +10,18 @@ union All
 SELECT 'High Salary' AS category, COUNT(*) as accounts_count
 FROM Accounts
 WHERE income > 50000;
+
+
+orrrr
+# Write your MySQL query statement below
+# Write your MySQL query statement below
+Select "High Salary" as category,Sum(Case when income>50000 then 1 else 0 end) as accounts_count from accounts
+ 
+UNION
+# Write your MySQL query statement below
+Select "Low Salary" as category,Sum(Case when income<20000 then 1 else 0 end) as accounts_count from accounts
+  
+UNION
+# Write your MySQL query statement below
+Select "Average Salary" as category,Sum(Case when income>=20000 and income<=50000 then 1 else 0 end) as accounts_count from accounts
+ 
